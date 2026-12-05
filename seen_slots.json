@@ -22,22 +22,20 @@
   "Tennis|Hyde Park|2026-12-06|17:00|60 min",
   "Tennis|Hyde Park|2026-12-06|18:00|60 min",
   "Tennis|Hyde Park|2026-12-06|19:00|60 min",
+  "Tennis|Hyde Park|2026-12-12|15:00|60 min",
   "Tennis|Hyde Park|2026-12-12|16:00|60 min",
   "Tennis|Hyde Park|2026-12-12|17:00|60 min",
   "Tennis|Hyde Park|2026-12-12|18:00|60 min",
   "Tennis|Hyde Park|2026-12-12|19:00|60 min",
-  "Tennis|Regent's Park|2026-12-05|18:00|60 min",
   "Tennis|Regent's Park|2026-12-05|19:00|60 min",
-  "Tennis|Regent's Park|2026-12-06|09:00|60 min",
   "Tennis|Regent's Park|2026-12-06|17:00|60 min",
   "Tennis|Regent's Park|2026-12-06|19:00|60 min",
-  "Tennis|Regent's Park|2026-12-12|16:00|60 min",
   "Tennis|Regent's Park|2026-12-12|17:00|60 min"
  ],
  "stats": {
   "day": "2026-12-05",
-  "checks": 66,
-  "new_slots": 29,
+  "checks": 67,
+  "new_slots": 30,
   "errors": 0
  }
 }
