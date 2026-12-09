@@ -11,12 +11,11 @@
   "Tennis|Hyde Park|2026-12-12|18:00|60 min",
   "Tennis|Hyde Park|2026-12-12|19:00|60 min",
   "Tennis|Hyde Park|2026-12-13|19:00|60 min",
-  "Tennis|Regent's Park|2026-12-13|10:00|60 min",
   "Tennis|Regent's Park|2026-12-13|19:00|60 min"
  ],
  "stats": {
   "day": "2026-12-09",
-  "checks": 63,
+  "checks": 64,
   "new_slots": 1,
   "errors": 0
  }
