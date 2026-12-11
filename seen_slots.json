@@ -15,9 +15,9 @@
   "Tennis|Regent's Park|2026-12-12|09:00|60 min"
  ],
  "stats": {
-  "day": "2026-12-10",
-  "checks": 145,
-  "new_slots": 4,
+  "day": "2026-12-11",
+  "checks": 1,
+  "new_slots": 0,
   "errors": 0
  }
 }
