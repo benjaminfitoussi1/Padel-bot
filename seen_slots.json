@@ -2,6 +2,7 @@
  "seen": [
   "Padel|Hyde Park|2026-12-12|18:00|60 min",
   "Padel|Hyde Park|2026-12-12|19:00|60 min",
+  "Padel|Hyde Park|2026-12-13|13:00|60 min",
   "Padel|Hyde Park|2026-12-13|14:00|60 min",
   "Padel|Hyde Park|2026-12-13|18:00|60 min",
   "Padel|Hyde Park|2026-12-19|09:00|60 min",
@@ -41,8 +42,8 @@
  ],
  "stats": {
   "day": "2026-12-12",
-  "checks": 70,
-  "new_slots": 39,
+  "checks": 71,
+  "new_slots": 40,
   "errors": 0
  }
 }
