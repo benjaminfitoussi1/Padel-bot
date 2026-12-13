@@ -24,7 +24,6 @@
   "Padel|Regent's Park|2026-12-20|17:00|60 min",
   "Padel|Regent's Park|2026-12-20|18:00|60 min",
   "Padel|Regent's Park|2026-12-20|19:00|60 min",
-  "Tennis|Hyde Park|2026-12-13|18:00|60 min",
   "Tennis|Hyde Park|2026-12-13|19:00|60 min",
   "Tennis|Hyde Park|2026-12-19|14:00|60 min",
   "Tennis|Hyde Park|2026-12-19|16:00|60 min",
@@ -55,7 +54,7 @@
  ],
  "stats": {
   "day": "2026-12-13",
-  "checks": 91,
+  "checks": 92,
   "new_slots": 43,
   "errors": 0
  }
