@@ -40,6 +40,7 @@
   "Tennis|Regent's Park|2026-12-19|19:00|60 min",
   "Tennis|Regent's Park|2026-12-20|09:00|60 min",
   "Tennis|Regent's Park|2026-12-20|10:00|60 min",
+  "Tennis|Regent's Park|2026-12-20|11:00|60 min",
   "Tennis|Regent's Park|2026-12-20|14:00|60 min",
   "Tennis|Regent's Park|2026-12-20|15:00|60 min",
   "Tennis|Regent's Park|2026-12-20|16:00|60 min",
@@ -49,8 +50,8 @@
  ],
  "stats": {
   "day": "2026-12-16",
-  "checks": 119,
-  "new_slots": 4,
+  "checks": 120,
+  "new_slots": 5,
   "errors": 0
  }
 }
