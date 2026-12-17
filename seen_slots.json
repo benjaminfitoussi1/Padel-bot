@@ -15,10 +15,14 @@
   "Padel|Regent's Park|2026-12-19|09:00|60 min",
   "Padel|Regent's Park|2026-12-19|11:00|60 min",
   "Padel|Regent's Park|2026-12-19|13:00|60 min",
+  "Padel|Regent's Park|2026-12-19|14:00|60 min",
+  "Padel|Regent's Park|2026-12-19|15:00|60 min",
   "Padel|Regent's Park|2026-12-19|16:00|60 min",
   "Padel|Regent's Park|2026-12-19|17:00|60 min",
   "Padel|Regent's Park|2026-12-19|18:00|60 min",
   "Padel|Regent's Park|2026-12-19|19:00|60 min",
+  "Padel|Regent's Park|2026-12-20|10:00|60 min",
+  "Padel|Regent's Park|2026-12-20|11:00|60 min",
   "Padel|Regent's Park|2026-12-20|15:00|60 min",
   "Padel|Regent's Park|2026-12-20|17:00|60 min",
   "Padel|Regent's Park|2026-12-20|18:00|60 min",
@@ -54,8 +58,8 @@
  ],
  "stats": {
   "day": "2026-12-17",
-  "checks": 108,
-  "new_slots": 5,
+  "checks": 109,
+  "new_slots": 9,
   "errors": 0
  }
 }
