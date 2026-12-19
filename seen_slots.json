@@ -1,6 +1,5 @@
 {
  "seen": [
-  "Padel|Hyde Park|2026-12-19|18:00|60 min",
   "Padel|Hyde Park|2026-12-19|19:00|60 min",
   "Padel|Hyde Park|2026-12-20|12:00|60 min",
   "Padel|Hyde Park|2026-12-20|13:00|60 min",
@@ -9,7 +8,6 @@
   "Padel|Hyde Park|2026-12-20|17:00|60 min",
   "Padel|Hyde Park|2026-12-20|18:00|60 min",
   "Padel|Hyde Park|2026-12-20|19:00|60 min",
-  "Padel|Regent's Park|2026-12-19|18:00|60 min",
   "Padel|Regent's Park|2026-12-20|10:00|60 min",
   "Padel|Regent's Park|2026-12-20|11:00|60 min",
   "Padel|Regent's Park|2026-12-20|13:00|60 min",
@@ -28,7 +26,6 @@
   "Tennis|Hyde Park|2026-12-20|17:00|60 min",
   "Tennis|Hyde Park|2026-12-20|18:00|60 min",
   "Tennis|Hyde Park|2026-12-20|19:00|60 min",
-  "Tennis|Regent's Park|2026-12-19|18:00|60 min",
   "Tennis|Regent's Park|2026-12-20|09:00|60 min",
   "Tennis|Regent's Park|2026-12-20|10:00|60 min",
   "Tennis|Regent's Park|2026-12-20|11:00|60 min",
@@ -39,7 +36,7 @@
  ],
  "stats": {
   "day": "2026-12-19",
-  "checks": 110,
+  "checks": 111,
   "new_slots": 6,
   "errors": 43
  }
