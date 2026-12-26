@@ -45,6 +45,7 @@
   "Tennis|Hyde Park|2027-01-02|18:00|60 min",
   "Tennis|Hyde Park|2027-01-02|19:00|60 min",
   "Tennis|Regent's Park|2026-12-27|09:00|60 min",
+  "Tennis|Regent's Park|2026-12-27|11:00|60 min",
   "Tennis|Regent's Park|2026-12-27|12:00|60 min",
   "Tennis|Regent's Park|2026-12-27|13:00|60 min",
   "Tennis|Regent's Park|2026-12-27|14:00|60 min",
@@ -63,8 +64,8 @@
  ],
  "stats": {
   "day": "2026-12-26",
-  "checks": 54,
-  "new_slots": 44,
+  "checks": 55,
+  "new_slots": 45,
   "errors": 43
  }
 }
