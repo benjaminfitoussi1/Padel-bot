@@ -5,6 +5,7 @@
   "Padel|Hyde Park|2027-01-02|12:00|60 min",
   "Padel|Hyde Park|2027-01-02|13:00|60 min",
   "Padel|Hyde Park|2027-01-02|14:00|60 min",
+  "Padel|Hyde Park|2027-01-02|15:00|60 min",
   "Padel|Hyde Park|2027-01-02|16:00|60 min",
   "Padel|Hyde Park|2027-01-02|17:00|60 min",
   "Padel|Hyde Park|2027-01-02|18:00|60 min",
@@ -98,8 +99,8 @@
  ],
  "stats": {
   "day": "2026-12-27",
-  "checks": 61,
-  "new_slots": 43,
+  "checks": 62,
+  "new_slots": 44,
   "errors": 44
  }
 }
