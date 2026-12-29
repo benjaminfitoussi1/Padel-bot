@@ -68,7 +68,6 @@
   "Tennis|Regent's Park|2027-01-02|19:00|60 min",
   "Tennis|Regent's Park|2027-01-03|09:00|60 min",
   "Tennis|Regent's Park|2027-01-03|10:00|60 min",
-  "Tennis|Regent's Park|2027-01-03|11:00|60 min",
   "Tennis|Regent's Park|2027-01-03|12:00|60 min",
   "Tennis|Regent's Park|2027-01-03|13:00|60 min",
   "Tennis|Regent's Park|2027-01-03|14:00|60 min",
@@ -80,7 +79,7 @@
  ],
  "stats": {
   "day": "2026-12-29",
-  "checks": 130,
+  "checks": 131,
   "new_slots": 1,
   "errors": 0
  }
