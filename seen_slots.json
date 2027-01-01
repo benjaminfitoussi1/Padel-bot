@@ -48,7 +48,6 @@
   "Tennis|Hyde Park|2027-01-03|18:00|60 min",
   "Tennis|Hyde Park|2027-01-03|19:00|60 min",
   "Tennis|Regent's Park|2027-01-02|09:00|60 min",
-  "Tennis|Regent's Park|2027-01-02|10:00|60 min",
   "Tennis|Regent's Park|2027-01-02|11:00|60 min",
   "Tennis|Regent's Park|2027-01-02|12:00|60 min",
   "Tennis|Regent's Park|2027-01-02|13:00|60 min",
@@ -71,7 +70,7 @@
  ],
  "stats": {
   "day": "2027-01-01",
-  "checks": 116,
+  "checks": 117,
   "new_slots": 4,
   "errors": 0
  }
