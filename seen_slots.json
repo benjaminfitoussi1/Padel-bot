@@ -37,7 +37,6 @@
   "Padel|Regent's Park|2027-01-09|19:00|60 min",
   "Tennis|Hyde Park|2027-01-02|10:00|60 min",
   "Tennis|Hyde Park|2027-01-02|11:00|60 min",
-  "Tennis|Hyde Park|2027-01-02|12:00|60 min",
   "Tennis|Hyde Park|2027-01-02|13:00|60 min",
   "Tennis|Hyde Park|2027-01-02|14:00|60 min",
   "Tennis|Hyde Park|2027-01-02|15:00|60 min",
@@ -85,7 +84,7 @@
  ],
  "stats": {
   "day": "2027-01-02",
-  "checks": 62,
+  "checks": 63,
   "new_slots": 38,
   "errors": 43
  }
