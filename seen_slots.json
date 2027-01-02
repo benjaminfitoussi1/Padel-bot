@@ -10,7 +10,6 @@
   "Padel|Hyde Park|2027-01-03|13:00|60 min",
   "Padel|Hyde Park|2027-01-03|17:00|60 min",
   "Padel|Hyde Park|2027-01-03|19:00|60 min",
-  "Padel|Hyde Park|2027-01-09|09:00|60 min",
   "Padel|Hyde Park|2027-01-09|10:00|60 min",
   "Padel|Hyde Park|2027-01-09|12:00|60 min",
   "Padel|Hyde Park|2027-01-09|17:00|60 min",
@@ -30,8 +29,6 @@
   "Padel|Regent's Park|2027-01-03|17:00|60 min",
   "Padel|Regent's Park|2027-01-03|18:00|60 min",
   "Padel|Regent's Park|2027-01-03|19:00|60 min",
-  "Padel|Regent's Park|2027-01-09|11:00|60 min",
-  "Padel|Regent's Park|2027-01-09|12:00|60 min",
   "Padel|Regent's Park|2027-01-09|13:00|60 min",
   "Padel|Regent's Park|2027-01-09|14:00|60 min",
   "Padel|Regent's Park|2027-01-09|15:00|60 min",
@@ -89,7 +86,7 @@
  ],
  "stats": {
   "day": "2027-01-02",
-  "checks": 59,
+  "checks": 60,
   "new_slots": 37,
   "errors": 43
  }
